@@ -76,9 +76,9 @@ That export prefixes pages, `_next/` assets, `og.jpg`, sitemap, and robots with 
 
 ### GitHub Pages (`/tezlawpomona`)
 
-Pushes to `main` run `.github/workflows/deploy-pages.yml`. The workflow installs with `npm ci`, builds with `NEXT_PUBLIC_BASE_PATH=/tezlawpomona`, and publishes `./out` through GitHub Actions Pages.
+Pushes to `main` run `.github/workflows/deploy-pages.yml`. The workflow installs with `npm ci`, builds with `NEXT_PUBLIC_BASE_PATH=/tezlawpomona`, and publishes `./out` through GitHub Actions Pages. Fonts are self-hosted from `@fontsource/*` packages, so the production build does not fetch Google Fonts.
 
-If the first deploy does not start, open the repository **Settings → Pages** and set **Source** to **GitHub Actions**.
+GitHub Pages must be enabled once in the repository: **Settings → Pages → Source → GitHub Actions**. The default `GITHUB_TOKEN` cannot create the Pages site, so `configure-pages` does not turn Pages on automatically.
 
 Live URL: [https://immai-la.github.io/tezlawpomona/](https://immai-la.github.io/tezlawpomona/)
 

@@ -1,0 +1,15 @@
+/* Self-hosted faces. Builds must not call Google Fonts at compile time. */
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource-variable/playfair-display/wght.css";
+@import "@fontsource/noto-sans-sc/400.css";
+@import "@fontsource/noto-sans-sc/500.css";
+@import "@fontsource/noto-sans-sc/700.css";
+@import "@fontsource/noto-serif-sc/500.css";
+@import "@fontsource/noto-serif-sc/700.css";
+
+:root {
+  --font-inter: "Inter Variable", Inter, sans-serif;
+  --font-playfair: "Playfair Display Variable", "Playfair Display", serif;
+  --font-noto-sans: "Noto Sans SC", sans-serif;
+  --font-noto-serif: "Noto Serif SC", serif;
+}
