@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0f1f33;
+  --slate: #1e293b;
+  --amber: #d96b27;
+  --amber-bright: #e06d1f;
+  --stone: #fafaf8;
+  --stone-2: #f3efe8;
+  --ink: #1a2332;
+  --muted: #5c6773;
+  --line: #e4ddd2;
+  --white: #ffffff;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-slate: var(--slate);
+  --color-amber: var(--amber);
+  --color-amber-bright: var(--amber-bright);
+  --color-stone: var(--stone);
+  --color-stone-2: var(--stone-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-sans: var(--font-inter), var(--font-noto-sans), "Noto Sans SC", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: var(--font-playfair), var(--font-noto-serif), "Noto Serif SC", "Songti SC",
+    Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--stone);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.serif {
+  font-family: var(--font-serif);
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.hairline {
+  border-color: var(--line);
+}

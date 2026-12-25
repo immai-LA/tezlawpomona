@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/" />
+  </url>
+  <url>
+    <loc>/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/" />
+  </url>
+  <url>
+    <loc>/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/" />
+  </url>
+  <url>
+    <loc>/immigration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/immigration/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/immigration/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/immigration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/immigration/" />
+  </url>
+  <url>
+    <loc>/zh/immigration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/immigration/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/immigration/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/immigration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/immigration/" />
+  </url>
+  <url>
+    <loc>/es/immigration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/immigration/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/immigration/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/immigration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/immigration/" />
+  </url>
+  <url>
+    <loc>/practice-areas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/" />
+  </url>
+  <url>
+    <loc>/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/about/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/about/" />
+  </url>
+  <url>
+    <loc>/zh/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/about/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/about/" />
+  </url>
+  <url>
+    <loc>/es/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/about/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/about/" />
+  </url>
+  <url>
+    <loc>/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/faq/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/faq/" />
+  </url>
+  <url>
+    <loc>/zh/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/faq/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/faq/" />
+  </url>
+  <url>
+    <loc>/es/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/faq/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/faq/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/faq/" />
+  </url>
+  <url>
+    <loc>/online-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/online-services/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/online-services/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/online-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/online-services/" />
+  </url>
+  <url>
+    <loc>/zh/online-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/online-services/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/online-services/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/online-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/online-services/" />
+  </url>
+  <url>
+    <loc>/es/online-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/online-services/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/online-services/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/online-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/online-services/" />
+  </url>
+  <url>
+    <loc>/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/news/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/news/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/news/" />
+  </url>
+  <url>
+    <loc>/zh/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/news/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/news/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/news/" />
+  </url>
+  <url>
+    <loc>/es/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/news/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/news/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/news/" />
+  </url>
+  <url>
+    <loc>/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/contact/" />
+  </url>
+  <url>
+    <loc>/zh/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/contact/" />
+  </url>
+  <url>
+    <loc>/es/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/contact/" />
+  </url>
+</urlset>
