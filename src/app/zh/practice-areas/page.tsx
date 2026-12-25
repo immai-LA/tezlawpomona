@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   path: "/practice-areas/",
   title: "业务范围",
   description:
-    "章诚律师事务所业务组，以及可在网站配置中调整的 Pomona 办公室受理标记。",
+    "章诚律师事务所 Pomona 办公室可以受理的业务，按类别排列，便于打开最接近您情况的详情页。",
 });
 
 export default function Page() {

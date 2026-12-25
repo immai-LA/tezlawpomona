@@ -101,13 +101,18 @@ export function legalServiceJsonLd(locale: Locale) {
         : locale === "es"
           ? "Oficina de Pomona de TEZ Law Firm. Los abogados ejercen en inglés y mandarín. Asistencia en español y vietnamita proporcionada por personal de la oficina (no por un abogado); vietnamita con cita previa. Teléfono: Por agregar."
           : "TEZ Law Firm Pomona Office. Attorneys practice in English and Mandarin. Spanish and Vietnamese assistance is provided by office staff, not an attorney. Phone: To be added.",
-    makesOffer: enabledPracticeAreas().map((area) => ({
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Service",
-        name: area.title[locale],
-      },
-    })),
+    knowsAbout: enabledPracticeAreas().map((area) => area.title[locale]),
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: locale === "zh" ? "业务范围" : locale === "es" ? "Áreas de práctica" : "Practice areas",
+      itemListElement: enabledPracticeAreas().map((area) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: area.title[locale],
+        },
+      })),
+    },
   };
 }
 

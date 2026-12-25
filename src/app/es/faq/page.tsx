@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   path: "/faq/",
   title: "Preguntas frecuentes",
   description:
-    "Preguntas frecuentes sobre la oficina de Pomona de TEZ Law Firm, consultas, idiomas, inmigración, patrimonios, arrendamientos, lesiones y negocios.",
+    "Preguntas frecuentes sobre la oficina de Pomona de TEZ Law Firm, consultas, idiomas, inmigración y lesiones por accidente de auto.",
 });
 
 export default function Page() {

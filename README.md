@@ -14,11 +14,12 @@ Almost all editable content lives in:
 
 ```text
 src/config/siteConfig.ts
+src/data/practiceAreas.ts
 ```
 
-Localized fields in that file include `en`, `zh`, and `es`. Navigation, home, inner pages, footer, JSON-LD, sitemap, and `llms.txt` read the same config, so these switches apply to `/`, `/zh/`, and `/es/` together:
+Localized fields include `en`, `zh`, and `es`. Navigation, home, inner pages, footer, JSON-LD, sitemap, and `llms.txt` read the same sources, so these switches apply to `/`, `/zh/`, and `/es/` together:
 
-- `practiceAreas`
+- `practiceCategories` and `practiceItems` in `src/data/practiceAreas.ts`
 - `onlineServiceCategories`
 - `newsArticles`
 - `socialLinks`
@@ -37,7 +38,7 @@ npm run generate:seo
 Leave these labels in place until the Pomona office confirms the missing facts. Do not invent replacements.
 
 - Phone: `contact.phone` is `null`. Pages show **To be added** / **待添加** / **Por agregar**.
-- Pomona practice-area intake: groups currently mirror the main firm. Intake badges and the practice note stay **To be confirmed** / **待确认** / **Por confirmar**, and the acceptance list stays **To be added / confirmed** / **待添加/确认** / **Por agregar / confirmar**.
+- Practice areas: the Pomona office list is the 5 categories and 24 detail pages in `src/data/practiceAreas.ts`.
 - Social accounts: firm-level links are temporarily mirrored. Pomona dedicated social accounts stay **To be added** / **待添加** / **Por agregar**.
 - News: articles temporarily mirror the main firm. The Pomona local news feed stays **To be added** / **待添加** / **Por agregar**.
 - Production domain: `brand.siteUrl` stays blank until the public URL is confirmed.
@@ -121,12 +122,9 @@ Open the file and change the fields below. After saving, navigation, pages, foot
 
 ### 5. Matters Pomona can take
 
-- Array: `practiceAreas`
-- `enabled: false` removes that group from nav, home, practice pages, footer, structured data, and `llms.txt`
-- `pomonaIntake: false` keeps the group visible but marks it for confirmation with the Pomona office
-- Confirm both flags before public launch. This office takes only matters it can handle
-
-Online-service categories use the same pattern: `onlineServiceCategories[].enabled`.
+- Edit `src/data/practiceAreas.ts` for the 5 categories and 24 detail pages
+- Each item needs a slug, badge, title, card summary, and the qualify / process / documents sections in English, Chinese, and Spanish
+- Online-service categories use `onlineServiceCategories[].enabled`. Keep immigration flat-fee services and the car-accident contingency entry only
 
 ### 6. Other common edits
 
@@ -157,9 +155,9 @@ The site does not show unverified win rates, case counts, or promised results.
 
 本站为三语网站：英文 `/`，简体中文 `/zh/`，西班牙语 `/es/`。律师仅以英语和普通话执业。西班牙语与越南语协助由办公室工作人员提供，并非律师；越南语需提前预约。律师语言仅列英语和普通话。
 
-可改内容集中在 `src/config/siteConfig.ts`。其中本地化字段均含 `en`、`zh`、`es`。`practiceAreas`、`onlineServiceCategories`、`newsArticles`、`socialLinks` 与 `contact` 的开关对三种语言同时生效。
+可改内容集中在 `src/config/siteConfig.ts` 与 `src/data/practiceAreas.ts`。其中本地化字段均含 `en`、`zh`、`es`。业务类别与详情页、`onlineServiceCategories`、`newsArticles`、`socialLinks` 与 `contact` 对三种语言同时生效。
 
-办公时间已确认：周一至周五 9:00–17:00，周六、周日休息，并保留预约说明。电话字段 `contact.phone` 目前为 `null`，页面显示“待添加”。确认号码前不要填写或展示任何未核实电话。Pomona 独立社媒账号、实际受理清单与本地新闻动态确认前，页面分别标注“待添加”、“待确认”或“待添加/确认”。生产域名 `brand.siteUrl` 确认前保持空白。
+办公时间已确认：周一至周五 9:00–17:00，周六、周日休息，并保留预约说明。电话字段 `contact.phone` 目前为 `null`，页面显示“待添加”。确认号码前不要填写或展示任何未核实电话。Pomona 独立社媒账号与本地新闻动态确认前，页面分别标注“待添加”。生产域名 `brand.siteUrl` 确认前保持空白。
 
 修改配置后请运行 `npm run generate:seo`。`npm run build` 会重新生成 SEO 文件，并导出静态站点到 `out/`。
 

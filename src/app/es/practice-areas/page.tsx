@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   path: "/practice-areas/",
   title: "Áreas de práctica",
   description:
-    "Grupos de práctica de TEZ Law Firm, con marcas de admisión de la oficina de Pomona que se pueden actualizar en la configuración del sitio.",
+    "Áreas de práctica que la oficina de Pomona de TEZ Law Firm puede atender, agrupadas para abrir la página más cercana a su situación.",
 });
 
 export default function Page() {

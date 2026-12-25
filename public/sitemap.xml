@@ -64,6 +64,531 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/" />
   </url>
   <url>
+    <loc>/practice-areas/deportation-defense/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/deportation-defense/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/deportation-defense/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/deportation-defense/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/deportation-defense/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/deportation-defense/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/deportation-defense/" />
+  </url>
+  <url>
+    <loc>/practice-areas/cancellation-of-removal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/cancellation-of-removal/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/cancellation-of-removal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/cancellation-of-removal/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/cancellation-of-removal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/cancellation-of-removal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/cancellation-of-removal/" />
+  </url>
+  <url>
+    <loc>/practice-areas/criminal-convictions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/criminal-convictions/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/criminal-convictions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/criminal-convictions/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/criminal-convictions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/criminal-convictions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/criminal-convictions/" />
+  </url>
+  <url>
+    <loc>/practice-areas/immigration-bonds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/immigration-bonds/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/immigration-bonds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/immigration-bonds/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/immigration-bonds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/immigration-bonds/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/immigration-bonds/" />
+  </url>
+  <url>
+    <loc>/practice-areas/immigration-appeals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/immigration-appeals/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/immigration-appeals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/immigration-appeals/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/immigration-appeals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/immigration-appeals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/immigration-appeals/" />
+  </url>
+  <url>
+    <loc>/practice-areas/green-card/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/green-card/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/green-card/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/green-card/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/green-card/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/green-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/green-card/" />
+  </url>
+  <url>
+    <loc>/practice-areas/family-petitions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/family-petitions/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/family-petitions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/family-petitions/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/family-petitions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/family-petitions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/family-petitions/" />
+  </url>
+  <url>
+    <loc>/practice-areas/marriage-green-card/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/marriage-green-card/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/marriage-green-card/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/marriage-green-card/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/marriage-green-card/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/marriage-green-card/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/marriage-green-card/" />
+  </url>
+  <url>
+    <loc>/practice-areas/removal-of-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/removal-of-conditions/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/removal-of-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/removal-of-conditions/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/removal-of-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/removal-of-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/removal-of-conditions/" />
+  </url>
+  <url>
+    <loc>/practice-areas/adjustment-of-status/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/adjustment-of-status/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/adjustment-of-status/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/adjustment-of-status/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/adjustment-of-status/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/adjustment-of-status/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/adjustment-of-status/" />
+  </url>
+  <url>
+    <loc>/practice-areas/consular-processing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/consular-processing/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/consular-processing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/consular-processing/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/consular-processing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/consular-processing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/consular-processing/" />
+  </url>
+  <url>
+    <loc>/practice-areas/k1-fiance-visa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/k1-fiance-visa/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/k1-fiance-visa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/k1-fiance-visa/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/k1-fiance-visa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/k1-fiance-visa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/k1-fiance-visa/" />
+  </url>
+  <url>
+    <loc>/practice-areas/waivers-i601a/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/waivers-i601a/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/waivers-i601a/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/waivers-i601a/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/waivers-i601a/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/waivers-i601a/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/waivers-i601a/" />
+  </url>
+  <url>
+    <loc>/practice-areas/citizenship/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/citizenship/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/citizenship/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/citizenship/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/citizenship/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/citizenship/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/citizenship/" />
+  </url>
+  <url>
+    <loc>/practice-areas/asylum/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/asylum/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/asylum/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/asylum/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/asylum/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/asylum/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/asylum/" />
+  </url>
+  <url>
+    <loc>/practice-areas/u-visa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/u-visa/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/u-visa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/u-visa/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/u-visa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/u-visa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/u-visa/" />
+  </url>
+  <url>
+    <loc>/practice-areas/vawa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/vawa/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/vawa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/vawa/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/vawa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/vawa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/vawa/" />
+  </url>
+  <url>
+    <loc>/practice-areas/sijs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/sijs/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/sijs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/sijs/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/sijs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/sijs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/sijs/" />
+  </url>
+  <url>
+    <loc>/practice-areas/tps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/tps/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/tps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/tps/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/tps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/tps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/tps/" />
+  </url>
+  <url>
+    <loc>/practice-areas/daca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/daca/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/daca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/daca/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/daca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/daca/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/daca/" />
+  </url>
+  <url>
+    <loc>/practice-areas/habeas-corpus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/habeas-corpus/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/habeas-corpus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/habeas-corpus/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/habeas-corpus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/habeas-corpus/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/habeas-corpus/" />
+  </url>
+  <url>
+    <loc>/practice-areas/mandamus-lawsuits/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/mandamus-lawsuits/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/mandamus-lawsuits/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/mandamus-lawsuits/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/mandamus-lawsuits/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/mandamus-lawsuits/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/mandamus-lawsuits/" />
+  </url>
+  <url>
+    <loc>/practice-areas/petition-for-review/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/petition-for-review/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/petition-for-review/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/petition-for-review/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/petition-for-review/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/petition-for-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/petition-for-review/" />
+  </url>
+  <url>
+    <loc>/practice-areas/car-accidents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/car-accidents/" />
+  </url>
+  <url>
+    <loc>/zh/practice-areas/car-accidents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/car-accidents/" />
+  </url>
+  <url>
+    <loc>/es/practice-areas/car-accidents/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/practice-areas/car-accidents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/practice-areas/car-accidents/" />
+  </url>
+  <url>
+    <loc>/attorney/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/attorney/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/attorney/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/attorney/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/attorney/" />
+  </url>
+  <url>
+    <loc>/zh/attorney/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/attorney/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/attorney/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/attorney/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/attorney/" />
+  </url>
+  <url>
+    <loc>/es/attorney/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="/attorney/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/attorney/" />
+    <xhtml:link rel="alternate" hreflang="es" href="/es/attorney/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/attorney/" />
+  </url>
+  <url>
     <loc>/about/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="/about/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="/zh/about/" />

@@ -3,23 +3,17 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import {
-  enabledPracticeAreas,
-  localePath,
-  switchLocalePath,
-  type Locale,
-} from "@/config/siteConfig";
+import { localePath, switchLocalePath, type Locale } from "@/config/siteConfig";
 import { tx, ui } from "@/content/copy";
 import { stripBasePath } from "@/lib/basePath";
 import { Logo } from "./Logo";
 
 const links = [
+  { path: "/", key: "home" as const },
   { path: "/practice-areas/", key: "practice" as const },
-  { path: "/immigration/", key: "immigration" as const },
+  { path: "/attorney/", key: "attorney" as const },
   { path: "/online-services/", key: "online" as const },
   { path: "/news/", key: "news" as const },
-  { path: "/about/", key: "about" as const },
-  { path: "/faq/", key: "faq" as const },
   { path: "/contact/", key: "contact" as const },
 ];
 
@@ -63,49 +57,17 @@ function LanguageSwitcher({
 export function Header({ locale }: { locale: Locale }) {
   const pathname = stripBasePath(usePathname() || "/");
   const [open, setOpen] = useState(false);
-  const [practiceOpen, setPracticeOpen] = useState(false);
-  const areas = enabledPracticeAreas();
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-stone/95 backdrop-blur">
-      <div className="mx-auto max-w-6xl px-4 lg:px-6">
-      <div className="flex items-center justify-between gap-3 py-3">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 lg:px-6">
         <Link href={localePath(locale, "/")} className="min-w-0 shrink" onClick={() => setOpen(false)}>
           <Logo locale={locale} />
         </Link>
 
-        <nav className="hidden items-center gap-3 whitespace-nowrap text-sm text-slate lg:flex xl:gap-5">
-          <div
-            className="relative"
-            onMouseEnter={() => setPracticeOpen(true)}
-            onMouseLeave={() => setPracticeOpen(false)}
-          >
-            <Link
-              href={localePath(locale, "/practice-areas/")}
-              className="hover:text-amber"
-            >
-              {tx(locale, ui.nav.practice)}
-            </Link>
-            {practiceOpen && (
-              <div className="absolute left-0 top-full z-50 mt-2 w-72 rounded-sm border border-line bg-white p-2 shadow-sm">
-                {areas.map((area) => (
-                  <Link
-                    key={area.id}
-                    href={`${localePath(locale, "/practice-areas/")}#${area.slug}`}
-                    className="block rounded-sm px-3 py-2 text-sm hover:bg-stone-2"
-                  >
-                    {area.title[locale]}
-                  </Link>
-                ))}
-              </div>
-            )}
-          </div>
-          {links.slice(1).map((link) => (
-            <Link
-              key={link.path}
-              href={localePath(locale, link.path)}
-              className="hover:text-amber"
-            >
+        <nav className="hidden items-center gap-4 whitespace-nowrap text-sm text-slate lg:flex">
+          {links.map((link) => (
+            <Link key={link.path} href={localePath(locale, link.path)} className="hover:text-amber">
               {tx(locale, ui.nav[link.key])}
             </Link>
           ))}
@@ -131,9 +93,8 @@ export function Header({ locale }: { locale: Locale }) {
           </button>
         </div>
       </div>
-      <div className="flex justify-start border-t border-line/80 py-2 lg:hidden">
+      <div className="border-t border-line/80 px-4 py-2 lg:hidden">
         <LanguageSwitcher locale={locale} pathname={pathname} />
-      </div>
       </div>
 
       {open && (

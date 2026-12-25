@@ -19,21 +19,40 @@ Managing Attorney: JJ Zhang, Esq. (章律师 · 主管律师), California State 
 
 Languages: attorneys work in English and Mandarin (普通话). Spanish help comes from office staff, not an attorney. Vietnamese help comes from office staff, not an attorney, and is by appointment.
 
-Consultation fee: $500 per hour, credited toward the fee if you hire the firm for that matter. By appointment, in person, by phone, or by video (Zoom / WeChat video).
+Consultations are by appointment.
 
 Zara is an automated digital assistant, not a lawyer, and does not give legal advice.
 
-## Practice areas enabled for this site
-These groups currently mirror the main firm. Pomona office case acceptance list: To be added / confirmed. Pomona 办公室实际受理清单：待添加/确认. Lista confirmada de casos de la oficina de Pomona: Por agregar / confirmar.
-- Immigration for individuals and families / 个人与家庭移民 / Inmigración para personas y familias
-- Business and investor immigration / 商业与投资移民 / Inmigración de negocios e inversionistas
-- Disputes and litigation / 纠纷与诉讼 / Disputas y litigio
-- Personal injury / 人身伤害 / Lesiones personales
-- Real estate and construction / 房地产与建筑工程 / Bienes raíces y construcción
-- Private client / 私人客户 / Clientes privados
-- Intellectual property / 知识产权 / Propiedad intelectual
-- Public companies / 上市公司 / Empresas públicas
-- Criminal defense / 刑事辩护 / Defensa penal
+## Practice areas confirmed for the Pomona office
+- Deportation Defense / 驱逐辩护 / Defensa contra la deportación
+  - Deportation Defense / 驱逐辩护 / Defensa contra la deportación (/practice-areas/deportation-defense/)
+  - Cancellation of Removal / 取消递解令 / Cancelación de deportación (/practice-areas/cancellation-of-removal/)
+  - Criminal Convictions and Immigration / 刑事定罪与移民后果 / Condenas penales e inmigración (/practice-areas/criminal-convictions/)
+  - Immigration Bonds / 移民保释 / Fianzas de inmigración (/practice-areas/immigration-bonds/)
+  - Immigration Appeals / 移民上诉 / Apelaciones de inmigración (/practice-areas/immigration-appeals/)
+- Keeping Families Together / 亲属与入籍 / Reunificación familiar y ciudadanía
+  - Green Card / 绿卡 / Residencia permanente (/practice-areas/green-card/)
+  - Family Petitions / 亲属移民申请 / Peticiones familiares (/practice-areas/family-petitions/)
+  - Marriage Green Card / 婚姻绿卡 / Residencia por matrimonio (/practice-areas/marriage-green-card/)
+  - Removal of Conditions (I-751) / 临时绿卡转永久（I-751） / Eliminación de condiciones (I-751) (/practice-areas/removal-of-conditions/)
+  - Adjustment of Status / 境内身份调整 / Ajuste de estatus (/practice-areas/adjustment-of-status/)
+  - Consular Processing / 领事馆程序 / Proceso consular (/practice-areas/consular-processing/)
+  - K-1 Fiancé Visa / K-1 未婚夫（妻）签证 / Visa de prometido K-1 (/practice-areas/k1-fiance-visa/)
+  - Waivers (I-601A) / 豁免申请（I-601A） / Perdones migratorios (I-601A) (/practice-areas/waivers-i601a/)
+  - Citizenship / 入籍公民 / Ciudadanía (/practice-areas/citizenship/)
+- Protection and Humanitarian Relief / 人道保护 / Protección y alivio humanitario
+  - Asylum / 庇护申请 / Asilo (/practice-areas/asylum/)
+  - U Visa / U 签证（受害者保护） / Visa U (/practice-areas/u-visa/)
+  - VAWA / VAWA 家暴受害者绿卡 / VAWA (/practice-areas/vawa/)
+  - SIJS / SIJS 特殊青少年移民 / SIJS (/practice-areas/sijs/)
+  - TPS / TPS 临时保护身份 / TPS (/practice-areas/tps/)
+  - DACA / DACA 幼年抵美暂缓递解 / DACA (/practice-areas/daca/)
+- Federal Litigation / 联邦诉讼 / Litigios federales
+  - Habeas Corpus / 人身保护令 / Hábeas corpus (/practice-areas/habeas-corpus/)
+  - Mandamus Lawsuits / 催办令诉讼 / Demandas de mandamus (/practice-areas/mandamus-lawsuits/)
+  - Petition for Review / 联邦巡回法院复审 / Petición de revisión (/practice-areas/petition-for-review/)
+- Car Accident Injuries / 车祸理赔 / Lesiones por accidente automovilístico
+  - Car Accident Injuries / 车祸理赔 / Accidentes automovilísticos (/practice-areas/car-accidents/)
 
 ## Social accounts
 Firm-level links are temporarily mirrored. Pomona dedicated social accounts: To be added. Pomona 独立社媒账号：待添加. Redes sociales propias de Pomona: Por agregar.
@@ -54,6 +73,7 @@ Articles temporarily mirror the main firm. Pomona office local news feed: To be 
 - Spanish: /es/
 - Immigration: /immigration/, /zh/immigration/, and /es/immigration/
 - Practice areas: /practice-areas/, /zh/practice-areas/, and /es/practice-areas/
+- Attorney: /attorney/, /zh/attorney/, and /es/attorney/
 - About: /about/, /zh/about/, and /es/about/
 - FAQ: /faq/, /zh/faq/, and /es/faq/
 - Online services: /online-services/, /zh/online-services/, and /es/online-services/

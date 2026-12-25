@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   path: "/faq/",
   title: "FAQ",
   description:
-    "Frequently asked questions about the TEZ Law Firm Pomona Office, consultations, languages, immigration, estates, landlord-tenant, injury, and business.",
+    "Frequently asked questions about the TEZ Law Firm Pomona Office, consultations, languages, immigration, and car accident injuries.",
 });
 
 export default function Page() {

@@ -63,10 +63,16 @@ export function OnlineServicesView({ locale }: { locale: Locale }) {
                   <p className="text-sm text-amber">{service.fee[locale]}</p>
                 </div>
                 <Link
-                  href={`${localePath(locale, "/contact/")}?service=${encodeURIComponent(service.name.en)}`}
+                  href={
+                    service.href
+                      ? localePath(locale, service.href)
+                      : `${localePath(locale, "/contact/")}?service=${encodeURIComponent(service.name.en)}`
+                  }
                   className="inline-flex w-fit rounded-sm border border-navy px-3 py-2 text-sm text-navy"
                 >
-                  {pick(locale, "Start online", "开始在线办理", "Comenzar en línea")}
+                  {service.href
+                    ? pick(locale, "Read more →", "查看详情 →", "Leer más →")
+                    : pick(locale, "Start online", "开始在线办理", "Comenzar en línea")}
                 </Link>
               </li>
             ))}

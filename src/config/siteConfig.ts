@@ -11,6 +11,8 @@
  * and public/sitemap.xml stay in sync. `npm run build` also regenerates them.
  */
 
+import { practiceCategories } from "@/data/practiceAreas";
+
 export type Locale = "en" | "zh" | "es";
 
 export type Localized = {
@@ -67,6 +69,7 @@ export type OnlineService = {
   name: Localized;
   fee: Localized;
   note?: Localized;
+  href?: string;
 };
 
 export type OnlineCategory = {
@@ -118,6 +121,7 @@ export const siteConfig = {
     state: "CA",
     zip: "91766",
     fullAddress: "21 Rancho Camino Dr, Suite 225, Pomona, CA 91766",
+    ctaAddress: "21 Rancho Camino Dr Ste 225, Pomona, CA 91766, USA",
     latitude: 34.0257971,
     longitude: -117.7600517,
     mapsUrl: "https://maps.app.goo.gl/WqXBicaGQTKSXcGy5",
@@ -164,9 +168,9 @@ export const siteConfig = {
       "Los enlaces de la firma se muestran de forma temporal. Redes sociales propias de Pomona: Por agregar",
     ),
     practice: enZh(
-      "These 9 groups currently mirror the main firm. Pomona office case acceptance list: To be added / confirmed",
-      "目前 9 个业务组暂与主所一致。Pomona 办公室实际受理清单：待添加/确认",
-      "Estos 9 grupos reflejan por ahora a la firma principal. Lista confirmada de casos de la oficina de Pomona: Por agregar / confirmar",
+      "Pomona office practice areas are listed on the Practice Areas page.",
+      "Pomona 办公室业务范围见业务范围页。",
+      "Las áreas de práctica de la oficina de Pomona aparecen en la página de Áreas de práctica.",
     ),
     news: enZh(
       "Articles temporarily mirror the main firm. Pomona office local news feed: To be added",
@@ -310,169 +314,7 @@ export const siteConfig = {
     },
   ] satisfies SisterOffice[],
 
-  /**
-   * Practice groups. Toggle `enabled` to add or remove a group everywhere.
-   * Toggle `pomonaIntake` to change the Pomona intake badge without hiding
-   * the group. Pomona office case acceptance list: to be added / confirmed.
-   */
-  practiceAreas: [
-    {
-      id: "immigration-family",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "immigration-individuals-families",
-      title: enZh(
-        "Immigration for individuals and families",
-        "个人与家庭移民", "Inmigración para personas y familias",
-      ),
-      summary: enZh(
-        "Family petitions, removal defense, and federal court options when a case stalls or a person is detained.",
-        "亲属申请、递解出境抗辩，以及案件久拖或当事人被羁押时的联邦法院途径。", "Peticiones familiares, defensa contra la deportación y opciones en tribunales federales cuando un caso se retrasa o una persona está detenida.",
-      ),
-      bullets: [
-        enZh("Family petitions and green cards", "亲属移民申请与绿卡", "Peticiones familiares y tarjetas de residencia"),
-        enZh("Removal defense, asylum, and bond", "递解出境抗辩、庇护与保释", "Defensa contra la deportación, asilo y fianza"),
-        enZh("Federal habeas and mandamus", "联邦人身保护令与强制令", "Hábeas corpus y mandamus federales"),
-      ],
-    },
-    {
-      id: "immigration-business",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "business-investor-immigration",
-      title: enZh("Business and investor immigration", "商业与投资移民", "Inmigración de negocios e inversionistas"),
-      summary: enZh(
-        "EB-5 and employment-based filings for investors, employers, and treaty visitors.",
-        "为投资人、雇主及条约国商务访客办理 EB-5 与职业移民申请。", "Trámites EB-5 y por empleo para inversionistas, empleadores y visitantes de países con tratado.",
-      ),
-      bullets: [
-        enZh("EB-5 petitions and RFE responses", "EB-5 申请及补件回复", "Peticiones EB-5 y respuestas a solicitudes de evidencia"),
-        enZh("H-1B, L-1, and EB-1/2/3", "H-1B、L-1 及 EB-1/2/3", "H-1B, L-1 y EB-1/2/3"),
-        enZh("E-1, E-2, and B-1", "E-1、E-2 及 B-1", "E-1, E-2 y B-1"),
-      ],
-    },
-    {
-      id: "disputes",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "disputes-litigation",
-      title: enZh("Disputes and litigation", "纠纷与诉讼", "Disputas y litigio"),
-      summary: enZh(
-        "Contract, partnership, agency, and landlord-tenant matters in Southern California.",
-        "南加州合同、合伙、行政机关及房东租客纠纷。", "Asuntos de contratos, sociedades, agencias y propietarios e inquilinos en el sur de California.",
-      ),
-      bullets: [
-        enZh("Contract and partnership disputes", "合同及合伙纠纷", "Disputas de contratos y de socios"),
-        enZh("Cases against government agencies", "针对政府机关的案件", "Casos contra agencias gubernamentales"),
-        enZh("Landlord–tenant and evictions", "房东租客与驱逐案件", "Propietarios e inquilinos, y desalojos"),
-      ],
-    },
-    {
-      id: "personal-injury",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "personal-injury",
-      title: enZh("Personal injury", "人身伤害", "Lesiones personales"),
-      summary: enZh(
-        "Vehicle collisions and injury claims in Southern California counties.",
-        "南加州各县车辆碰撞及其他人身伤害索赔。", "Choques de vehículos y reclamos por lesiones en condados del sur de California.",
-      ),
-      bullets: [
-        enZh("Vehicle collisions and injury claims", "车辆碰撞与伤害索赔", "Choques de vehículos y reclamos por lesiones"),
-        enZh("Records, liens, and insurer contact", "病历、留置权与保险公司沟通", "Expedientes, gravámenes y contacto con aseguradoras"),
-        enZh("Southern California counties", "南加州各县", "Condados del sur de California"),
-      ],
-    },
-    {
-      id: "real-estate",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "real-estate-construction",
-      title: enZh("Real estate and construction", "房地产与建筑工程", "Bienes raíces y construcción"),
-      summary: enZh(
-        "Purchases, title disputes, and construction contracts for owners and developers.",
-        "为业主与开发商处理买卖、产权纠纷及工程合同。", "Compras, disputas de títulos y contratos de construcción para propietarios y desarrolladores.",
-      ),
-      bullets: [
-        enZh("Purchases and sales", "房产买卖", "Compras y ventas"),
-        enZh("Title and co-owner disputes", "产权与共有人纠纷", "Disputas de títulos y entre copropietarios"),
-        enZh("Construction contracts and permits", "工程合同与许可", "Contratos de construcción y permisos"),
-      ],
-    },
-    {
-      id: "private-client",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "private-client",
-      title: enZh("Private client", "私人客户", "Clientes privados"),
-      summary: enZh(
-        "Wills, trusts, marital agreements, and planning for families with assets in more than one country.",
-        "遗嘱、信托、婚姻协议，以及资产分布在不同国家的家庭规划。", "Testamentos, fideicomisos, acuerdos matrimoniales y planificación para familias con bienes en más de un país.",
-      ),
-      bullets: [
-        enZh("Wills and living trusts", "遗嘱与生前信托", "Testamentos y fideicomisos en vida"),
-        enZh(
-          "Premarital and postmarital agreements",
-          "婚前及婚后协议", "Acuerdos prenupciales y postnupciales",
-        ),
-        enZh("Cross-border assets", "跨境资产", "Bienes transfronterizos"),
-      ],
-    },
-    {
-      id: "ip",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "intellectual-property",
-      title: enZh("Intellectual property", "知识产权", "Propiedad intelectual"),
-      summary: enZh(
-        "Trademarks, copyrights, patents with a registered practitioner, and IP terms in business deals.",
-        "商标、版权、与注册执业人员合作的专利事务，以及商业交易中的知识产权条款。", "Marcas, derechos de autor, patentes con un profesional registrado y cláusulas de propiedad intelectual en negocios.",
-      ),
-      bullets: [
-        enZh("Trademarks and copyrights", "商标与版权", "Marcas y derechos de autor"),
-        enZh(
-          "Patents with a registered practitioner",
-          "与注册执业人员合作办理专利", "Patentes con un profesional registrado",
-        ),
-        enZh("IP in business deals", "商业交易中的知识产权", "Propiedad intelectual en negocios"),
-      ],
-    },
-    {
-      id: "public-companies",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "public-companies",
-      title: enZh("Public companies", "上市公司", "Empresas públicas"),
-      summary: enZh(
-        "OTC reporting, Nasdaq uplisting readiness, and coordination with the deal team.",
-        "OTC 信息披露、纳斯达克转板准备，以及与交易团队的协作。", "Informes OTC, preparación para pasar a Nasdaq y coordinación con el equipo de la operación.",
-      ),
-      bullets: [
-        enZh("OTC reporting compliance", "OTC 信息披露合规", "Cumplimiento de informes OTC"),
-        enZh("Nasdaq uplisting readiness", "纳斯达克转板准备", "Preparación para pasar a Nasdaq"),
-        enZh("Deal-team coordination", "交易团队协作", "Coordinación con el equipo de la operación"),
-      ],
-    },
-    {
-      id: "criminal-defense",
-      enabled: true,
-      pomonaIntake: true,
-      slug: "criminal-defense",
-      title: enZh("Criminal defense", "刑事辩护", "Defensa penal"),
-      summary: enZh(
-        "DUI, misdemeanor, and felony cases in California courts, with review of immigration consequences.",
-        "加州法院的酒驾、轻罪与重罪案件，并审查移民后果。", "Casos de DUI, delitos menores y graves en tribunales de California, con revisión de consecuencias migratorias.",
-      ),
-      bullets: [
-        enZh("DUI, including the DMV hearing", "酒驾案件，含 DMV 听证", "DUI, incluida la audiencia del DMV"),
-        enZh("Misdemeanor and felony defense", "轻罪与重罪辩护", "Defensa de delitos menores y graves"),
-        enZh(
-          "Immigration-consequence review before a plea",
-          "认罪前审查移民后果", "Revisión de consecuencias migratorias antes de una declaración",
-        ),
-      ],
-    },
-  ] satisfies PracticeArea[],
+  /** Practice categories and detail pages live in src/data/practiceAreas.ts. */
 
   /**
    * News / policy broadcast. Replace, disable, or add entries here.
@@ -604,121 +446,6 @@ export const siteConfig = {
       ],
     },
     {
-      id: "landlords",
-      enabled: true,
-      title: enZh("Landlords and property managers", "房东与物业经理", "Propietarios y administradores"),
-      intro: enZh(
-        "Leases, notices, and uncontested evictions. Confirm county coverage with the Pomona office before starting.",
-        "租约、通知与无争议驱逐。开始前请向 Pomona 办公室确认所涉县是否受理。", "Arrendamientos, avisos y desalojos no disputados. Confirme la cobertura del condado con la oficina de Pomona antes de comenzar.",
-      ),
-      feeNote: enZh(
-        "Prices: residential · commercial. Court costs (filing, process service, sheriff) are extra.",
-        "价格：住宅 · 商业。法院费用（立案、送达、警长执行）另计。", "Precios: residencial · comercial. Los costos judiciales (presentación, notificación y sheriff) son aparte.",
-      ),
-      services: [
-        { id: "notice-pay", name: enZh("3-day notice to pay rent or quit", "三日期限支付租金或迁离通知", "Aviso de 3 días para pagar la renta o desocupar"), fee: enZh("$195 · $245", "$195 · $245", "$195 · $245") },
-        { id: "notice-covenant", name: enZh("3-day notice to perform covenant or quit (lease violation)", "三日期限履行租约或迁离通知（违约）", "Aviso de 3 días para cumplir el contrato o desocupar (incumplimiento)"), fee: enZh("$245 · $295", "$245 · $295", "$245 · $295") },
-        { id: "ud", name: enZh("Uncontested eviction lawsuit (unlawful detainer)", "无争议驱逐诉讼（非法占有）", "Demanda de desalojo no disputada (detención ilegal)"), fee: enZh("$895 · $1,295", "$895 · $1,295", "$895 · $1,295") },
-        { id: "lease", name: enZh("Residential lease (California)", "住宅租约（加州）", "Contrato de arrendamiento residencial (California)"), fee: enZh("$350", "$350", "$350") },
-      ],
-    },
-    {
-      id: "estates",
-      enabled: true,
-      title: enZh("Wills, trusts, powers of attorney, and estates", "遗嘱、信托、授权书与遗产", "Testamentos, fideicomisos, poderes y sucesiones"),
-      intro: enZh(
-        "Plan ahead, update a trust, transfer a home, or settle a loved one’s property without full probate. California property.",
-        "预先规划、更新信托、过户住宅，或以简易程序处理亲人财产。适用于加州财产。", "Planifique con anticipación, actualice un fideicomiso, transfiera una vivienda o resuelva los bienes de un ser querido sin sucesión completa. Bienes en California.",
-      ),
-      feeNote: enZh(
-        "Wills and trusts: one person · couple. County recording fees and transfer tax are extra; the spousal property petition’s court fee ($435) is collected with the flat fee.",
-        "遗嘱与信托：一人 · 夫妻。县登记费与过户税另计；配偶财产申请的法院费（435 美元）与固定费用一并收取。", "Testamentos y fideicomisos: una persona · pareja. Las tarifas de registro del condado y el impuesto de transferencia son aparte; la tarifa judicial de la petición de bienes conyugales (435 dólares) se cobra junto con la tarifa fija.",
-      ),
-      services: [
-        { id: "will", name: enZh("Will package", "遗嘱套餐", "Paquete de testamento"), fee: enZh("$795 · $1,195", "$795 · $1,195", "$795 · $1,195") },
-        { id: "trust", name: enZh("Living trust package", "生前信托套餐", "Paquete de fideicomiso en vida"), fee: enZh("$1,950 · $2,750", "$1,950 · $2,750", "$1,950 · $2,750") },
-        { id: "tod", name: enZh("Transfer-on-death deed", "死亡时转移契据", "Escritura de transferencia al fallecer"), fee: enZh("$395", "$395", "$395") },
-        { id: "poa", name: enZh("Power of attorney and advance health care directive (one person)", "授权书与预先医疗指示（一人）", "Poder y directiva anticipada de atención médica (una persona)"), fee: enZh("$395", "$395", "$395") },
-        { id: "trust-amend", name: enZh("Amendment to an existing living trust", "现有生前信托修订", "Enmienda a un fideicomiso en vida existente"), fee: enZh("$750", "$750", "$750") },
-        { id: "cert-trust", name: enZh("Certification of trust (Probate Code § 18100.5)", "信托证明（遗嘱认证法典第 18100.5 条）", "Certificación de fideicomiso (Código de Sucesiones § 18100.5)"), fee: enZh("$295", "$295", "$295") },
-        { id: "deed", name: enZh("Grant deed or quitclaim deed", "授予契据或放弃权利契据", "Escritura de concesión o de renuncia"), fee: enZh("$495", "$495", "$495") },
-        { id: "small-estate", name: enZh("Small estate affidavit (Probate Code § 13100)", "小额遗产宣誓书（遗嘱认证法典第 13100 条）", "Declaración jurada de sucesión menor (Código de Sucesiones § 13100)"), fee: enZh("$495", "$495", "$495") },
-        { id: "spousal", name: enZh("Spousal property petition (form DE-221)", "配偶财产申请（DE-221 表）", "Petición de bienes conyugales (formulario DE-221)"), fee: enZh("$1,500", "$1,500", "$1,500") },
-        { id: "joint-tenant", name: enZh("Affidavit of death of joint tenant", "联权共有人死亡宣誓书", "Declaración jurada de fallecimiento de cotitular conjunto"), fee: enZh("$395", "$395", "$395") },
-      ],
-    },
-    {
-      id: "family-court",
-      enabled: true,
-      title: enZh("Marriage, divorce, and name change", "婚姻、离婚与改名", "Matrimonio, divorcio y cambio de nombre"),
-      intro: enZh(
-        "Prenups and postnups, uncontested divorce with no children, and adult name changes. Confirm county coverage with the Pomona office.",
-        "婚前与婚后协议、无子女且条款已达成一致的无争议离婚，以及成人改名。请向 Pomona 办公室确认所涉县。", "Acuerdos prenupciales y postnupciales, divorcio no disputado sin hijos y cambios de nombre de adultos. Confirme la cobertura del condado con la oficina de Pomona.",
-      ),
-      feeNote: enZh(
-        "Court filing fee ($435) collected with the flat fee; newspaper publication for a name change is extra.",
-        "法院立案费（435 美元）与固定费用一并收取；改名的报纸公告费另计。", "La tarifa de presentación judicial (435 dólares) se cobra junto con la tarifa fija; la publicación en periódico para un cambio de nombre es aparte.",
-      ),
-      services: [
-        { id: "prenup", name: enZh("Premarital or postmarital agreement", "婚前或婚后协议", "Acuerdo prenupcial o postnupcial"), fee: enZh("$2,500", "$2,500", "$2,500") },
-        { id: "divorce", name: enZh("Uncontested divorce, no children, terms agreed", "无争议离婚，无子女，条款已约定", "Divorcio no disputado, sin hijos, términos acordados"), fee: enZh("$1,500", "$1,500", "$1,500") },
-        { id: "name-change", name: enZh("Adult name change", "成人改名", "Cambio de nombre de adulto"), fee: enZh("$750", "$750", "$750") },
-      ],
-    },
-    {
-      id: "business",
-      enabled: true,
-      title: enZh("Business and brand", "商业与品牌", "Negocios y marca"),
-      intro: enZh(
-        "Form, run, or close a company, register a business name, and protect a brand. Trademark and copyright: anywhere in the U.S.",
-        "设立、运营或注销公司，登记商号，并保护品牌。商标与版权适用于全美。", "Constituya, opere o cierre una empresa, registre un nombre comercial y proteja una marca. Marcas y derechos de autor: en cualquier lugar de EE. UU.",
-      ),
-      feeNote: enZh(
-        "State, county, USPTO, and Copyright Office fees are extra.",
-        "州、县、USPTO 及版权局费用另计。", "Las tarifas estatales, del condado, de la USPTO y de la Oficina de Derechos de Autor son aparte.",
-      ),
-      services: [
-        { id: "llc1", name: enZh("LLC with one owner", "一人有限责任公司", "LLC con un solo dueño"), fee: enZh("$995", "$995", "$995") },
-        { id: "llc2", name: enZh("LLC with two or more owners", "两名及以上所有人的有限责任公司", "LLC con dos o más dueños"), fee: enZh("$1,495", "$1,495", "$1,495") },
-        { id: "corp", name: enZh("Corporation", "股份公司", "Corporación"), fee: enZh("$1,295", "$1,295", "$1,295") },
-        { id: "dba", name: enZh("Fictitious business name (DBA) statement", "虚构商号（DBA）声明", "Declaración de nombre comercial ficticio (DBA)"), fee: enZh("$295", "$295", "$295") },
-        { id: "tm", name: enZh("U.S. trademark registration", "美国商标注册", "Registro de marca en EE. UU."), fee: enZh("$750 + USPTO fee $350 per class", "$750 + 每类 USPTO 费用 $350", "$750 + tarifa USPTO de $350 por clase") },
-        { id: "cr", name: enZh("Copyright registration, one work", "版权登记，一件作品", "Registro de derechos de autor, una obra"), fee: enZh("$350", "$350", "$350") },
-        { id: "s-corp", name: enZh("S corporation election (IRS Form 2553)", "S 公司选择（IRS 2553 表）", "Elección de corporación S (Formulario 2553 del IRS)"), fee: enZh("$250", "$250", "$250") },
-        { id: "close", name: enZh("Close a California LLC or corporation", "注销加州有限责任公司或股份公司", "Cerrar una LLC o corporación de California"), fee: enZh("$595", "$595", "$595") },
-      ],
-    },
-    {
-      id: "apostille",
-      enabled: true,
-      title: enZh("Documents for use abroad", "境外使用文件", "Documentos para uso en el extranjero"),
-      intro: enZh("Apostilles and Taiwan authentication.", "海牙认证与台湾验证。", "Apostillas y autenticación para Taiwán."),
-      feeNote: enZh(
-        "Per document. Government fee and tracked return shipping included.",
-        "按文件计费。含政府费用与可追踪回邮。", "Por documento. Incluye la tarifa gubernamental y el envío de regreso con seguimiento.",
-      ),
-      services: [
-        { id: "apostille-ca", name: enZh("Apostille for a California document", "加州文件海牙认证", "Apostilla para un documento de California"), fee: enZh("$195", "$195", "$195") },
-        { id: "apostille-fed", name: enZh("Apostille for a federal document", "联邦文件海牙认证", "Apostilla para un documento federal"), fee: enZh("$195", "$195", "$195") },
-        { id: "taiwan", name: enZh("Authentication for use in Taiwan (TECO)", "台湾使用验证（台北经济文化办事处）", "Autenticación para uso en Taiwán (TECO)"), fee: enZh("$195", "$195", "$195") },
-      ],
-    },
-    {
-      id: "disputes-records",
-      enabled: true,
-      title: enZh("Disputes and criminal records", "纠纷与刑事记录", "Disputas y antecedentes penales"),
-      intro: enZh(
-        "A demand letter, small claims coaching, or clearing a California conviction. Confirm county coverage for expungement with the Pomona office.",
-        "催告函、小额索赔辅导，或清除加州定罪记录。清除记录所涉县请向 Pomona 办公室确认。", "Una carta de requerimiento, orientación para reclamos menores o eliminación de una condena en California. Confirme la cobertura del condado para la eliminación con la oficina de Pomona.",
-      ),
-      feeNote: enZh("Court and government fees are extra. California matters.", "法院及政府费用另计。加州事项。", "Las tarifas judiciales y gubernamentales son aparte. Asuntos de California."),
-      services: [
-        { id: "demand", name: enZh("Demand letter", "催告函", "Carta de requerimiento"), fee: enZh("$350", "$350", "$350") },
-        { id: "small-claims", name: enZh("Small claims coaching (California)", "小额索赔辅导（加州）", "Orientación para reclamos menores (California)"), fee: enZh("$350", "$350", "$350") },
-        { id: "expunge", name: enZh("Expungement (Penal Code § 1203.4 dismissal), one case", "清除定罪记录（刑法第 1203.4 条撤销），一案", "Eliminación de antecedentes (desestimación según el Código Penal § 1203.4), un caso"), fee: enZh("$1,500", "$1,500", "$1,500") },
-      ],
-    },
-    {
       id: "injury",
       enabled: true,
       title: enZh("Car accident injuries", "车祸人身伤害", "Lesiones por accidente de auto"),
@@ -731,7 +458,7 @@ export const siteConfig = {
         "律师费按追回金额的一定比例收取。本所垫付案件成本，从赔偿中偿还；如未追回任何款项，您无需支付律师费或成本。", "Los honorarios son un porcentaje de lo recuperado. La firma adelanta los costos del caso, que se reembolsan con la recuperación; si no se recupera nada, usted no debe nada: ni honorarios ni costos.",
       ),
       services: [
-        { id: "car-accident", name: enZh("Car accident injury claim", "车祸人身伤害索赔", "Reclamo por lesiones en accidente de auto"), fee: enZh("Contingency fee", "风险代理收费", "Honorarios de contingencia") },
+        { id: "car-accident", name: enZh("Car accident injury claim", "车祸人身伤害索赔", "Reclamo por lesiones en accidente de auto"), fee: enZh("Contingency fee", "风险代理收费", "Honorarios de contingencia"), href: "/practice-areas/car-accidents/" },
       ],
     },
   ] satisfies OnlineCategory[],
@@ -741,8 +468,8 @@ export function t(locale: Locale, value: Localized): string {
   return value[locale];
 }
 
-export function enabledPracticeAreas(): PracticeArea[] {
-  return siteConfig.practiceAreas.filter((area) => area.enabled);
+export function enabledPracticeAreas() {
+  return practiceCategories;
 }
 
 export function enabledNews(): NewsArticle[] {

@@ -37,8 +37,8 @@ export const faqGroups: FaqGroup[] = [
           "咨询如何收费？", "¿Cuánto cuesta una consulta?",
         ),
         answer: L(
-          "Consultations are $500 per hour, credited toward the fee if you hire the firm for that matter. They are by appointment, in person, by phone, or by video (Zoom or WeChat video).",
-          "咨询费为每小时 500 美元；如您就该事项委托本所，咨询费可抵扣律师费。请提前预约，可面谈、电话或视频（Zoom 或微信视频）。", "Las consultas cuestan 500 dólares por hora y se acreditan a los honorarios si contrata a la firma para ese asunto. Son con cita previa, en persona, por teléfono o por video (Zoom o video de WeChat).",
+          "Consultations are by appointment, in person, by phone, or by video (Zoom or WeChat video).",
+          "咨询须提前预约，可面谈、电话或视频（Zoom 或微信视频）。", "Las consultas son con cita previa, en persona, por teléfono o por video (Zoom o video de WeChat).",
         ),
       },
       {
@@ -75,8 +75,8 @@ export const faqGroups: FaqGroup[] = [
           "咨询时应携带哪些材料？", "¿Qué debo llevar a una consulta?",
         ),
         answer: L(
-          "Bring letters, notices, or court papers with their envelopes; contracts, leases, or title documents; passports and IDs; and, for immigration matters, visas, I-94 records, and any USCIS or immigration-court papers. Copies or phone photos are fine. Also bring a short timeline of what happened.",
-          "请携带信件、通知或法院文件及其信封；合同、租约或产权文件；护照与身份证件；如属移民事项，请一并携带签证、I-94 记录以及任何 USCIS 或移民法庭文件。复印件或手机照片即可。另请准备简要时间线。", "Traiga cartas, notificaciones o documentos judiciales con sus sobres; contratos, arrendamientos o documentos de título; pasaportes e identificaciones; y, en asuntos de inmigración, visas, registros I-94 y cualquier documento de USCIS o del tribunal de inmigración. Bastan copias o fotos del teléfono. Traiga también una cronología breve de lo ocurrido.",
+          "Bring letters, notices, or court papers with their envelopes; passports and IDs; visas, I-94 records, and any USCIS or immigration-court papers; and, for a car accident, photos, insurance details, and medical records. Copies or phone photos are fine. Also bring a short timeline of what happened.",
+          "请携带信件、通知或法院文件及其信封；护照与身份证件；签证、I-94 记录以及任何 USCIS 或移民法庭文件；如属车祸，请一并携带照片、保险信息与病历。复印件或手机照片即可。另请准备简要时间线。", "Traiga cartas, notificaciones o documentos judiciales con sus sobres; pasaportes e identificaciones; visas, registros I-94 y cualquier documento de USCIS o del tribunal de inmigración; y, en un accidente de auto, fotos, datos del seguro e historiales médicos. Bastan copias o fotos del teléfono. Traiga también una cronología breve de lo ocurrido.",
         ),
       },
       {
@@ -86,8 +86,8 @@ export const faqGroups: FaqGroup[] = [
           "事务所是否受理加州以外的案件？", "¿La firma acepta casos fuera de California?",
         ),
         answer: L(
-          "Immigration law is federal, so immigration matters can be handled for clients anywhere in the United States. Other matters are handled under California law. Pomona office intake is limited to matters this office can take.",
-          "移民法属于联邦法，因此可为全美客户办理移民事务。其他事项按加州法律办理。Pomona 办公室仅受理本办公室可以处理的案件。", "La ley de inmigración es federal, así que los asuntos de inmigración pueden atenderse para clientes en cualquier lugar de Estados Unidos. Los demás asuntos se manejan según la ley de California. La admisión de la oficina de Pomona se limita a los asuntos que esta oficina puede atender.",
+          "Immigration law is federal, so immigration matters can be handled for clients anywhere in the United States. Car accident injury claims are handled under the law that applies to the crash. Pomona office intake is limited to matters this office can take.",
+          "移民法属于联邦法，因此可为全美客户办理移民事务。车祸人身伤害索赔按适用于该事故的法律办理。Pomona 办公室仅受理本办公室可以处理的案件。", "La ley de inmigración es federal, así que los asuntos de inmigración pueden atenderse para clientes en cualquier lugar de Estados Unidos. Los reclamos por lesiones en accidentes de auto se manejan según la ley que aplica al choque. La admisión de la oficina de Pomona se limita a los asuntos que esta oficina puede atender.",
         ),
       },
     ],
@@ -154,62 +154,6 @@ export const faqGroups: FaqGroup[] = [
     ],
   },
   {
-    id: "estate",
-    title: L("Estate planning", "遗产规划", "Planificación patrimonial"),
-    items: [
-      {
-        id: "no-will",
-        question: L(
-          "What happens if someone dies without a will in California?",
-          "在加州未立遗嘱去世会怎样？", "¿Qué ocurre si alguien muere sin testamento en California?",
-        ),
-        answer: L(
-          "California’s intestacy rules decide who inherits. Generally the surviving spouse or registered domestic partner receives the community property, and separate property is shared between the spouse and the children (or, if there are no children, parents or siblings). An estate above the small-estate limits usually has to go through probate.",
-          "加州无遗嘱继承规则决定由谁继承。一般而言，在世配偶或注册家庭伴侣取得夫妻共同财产；个人财产由配偶与子女分享（如无子女，则由父母或兄弟姐妹分享）。超过小额遗产限额的遗产通常须经过遗嘱认证。", "Las reglas de sucesión intestada de California deciden quién hereda. Por lo general, el cónyuge sobreviviente o la pareja doméstica registrada recibe los bienes gananciales, y los bienes separados se comparten entre el cónyuge y los hijos (o, si no hay hijos, los padres o hermanos). Un patrimonio por encima de los límites de sucesión menor suele tener que pasar por sucesión judicial.",
-        ),
-      },
-      {
-        id: "will-vs-trust",
-        question: L(
-          "What is the difference between a will and a living trust?",
-          "遗嘱与生前信托有何区别？", "¿Cuál es la diferencia entre un testamento y un fideicomiso en vida?",
-        ),
-        answer: L(
-          "A will says who receives your property, but property passing under a will usually has to go through probate, which is public and can take a year or more. A funded living trust holds your property during your life and can pass it to beneficiaries without probate. A will is still useful alongside a trust, for example to name guardians for minor children.",
-          "遗嘱指定财产由谁取得，但依遗嘱转移的财产通常须经过遗嘱认证，该程序公开，可能持续一年或更久。已注入资产的生前信托在您生前持有财产，并可在不经遗嘱认证的情况下转移给受益人。遗嘱仍可与信托并用，例如为未成年子女指定监护人。", "Un testamento dice quién recibe sus bienes, pero los bienes que pasan por testamento suelen tener que pasar por sucesión judicial, que es pública y puede tardar un año o más. Un fideicomiso en vida financiado guarda sus bienes durante su vida y puede pasarlos a los beneficiarios sin sucesión judicial. Un testamento sigue siendo útil junto con un fideicomiso, por ejemplo para nombrar tutores de hijos menores.",
-        ),
-      },
-    ],
-  },
-  {
-    id: "landlord",
-    title: L("Landlord and tenant", "房东与租客", "Propietarios e inquilinos"),
-    items: [
-      {
-        id: "ud-deadline",
-        question: L(
-          "I was served with an eviction lawsuit. How long do I have to respond?",
-          "我收到了驱逐诉讼，须在多久内答辩？", "Me notificaron una demanda de desalojo. ¿Cuánto tiempo tengo para responder?",
-        ),
-        answer: L(
-          "In California a tenant generally has 10 court days (weekends and court holidays are not counted) after being served with an unlawful detainer lawsuit to file a response. If no response is filed, the landlord can ask for a default judgment. Read the papers right away and get advice.",
-          "在加州，租客在收到非法占有（驱逐）诉讼后，一般有 10 个法院工作日（周末与法院假日不计）提出答辩。如未答辩，房东可申请缺席判决。请立即阅读文件并寻求意见。", "En California, un inquilino por lo general tiene 10 días judiciales (no se cuentan fines de semana ni feriados judiciales) después de ser notificado de una demanda de detención ilegal para presentar una respuesta. Si no se presenta respuesta, el propietario puede pedir una sentencia en rebeldía. Lea los documentos de inmediato y busque asesoría.",
-        ),
-      },
-      {
-        id: "notice",
-        question: L(
-          "What notice must a landlord give before filing an eviction?",
-          "房东提起驱逐前须发出何种通知？", "¿Qué aviso debe dar un propietario antes de presentar un desalojo?",
-        ),
-        answer: L(
-          "It depends on the reason. For unpaid rent, a 3-day notice to pay or quit (weekends and court holidays are not counted). To end a month-to-month tenancy, usually 30 or 60 days’ notice, or 90 days in some subsidized housing. Many California rentals are also covered by the Tenant Protection Act or a local ordinance. A defective notice can sink the case.",
-          "取决于原因。欠租一般须发出三日期限支付或迁离通知（周末与法院假日不计）。终止按月租赁通常须提前 30 或 60 天通知，部分补贴住房为 90 天。许多加州租赁还受《租客保护法》或地方条例约束。通知有瑕疵可能导致案件失败。", "Depende del motivo. Por renta impaga, un aviso de 3 días para pagar o desocupar (no se cuentan fines de semana ni feriados judiciales). Para terminar un arrendamiento mes a mes, por lo general 30 o 60 días de aviso, o 90 días en algunas viviendas subsidiadas. Muchos alquileres de California también están cubiertos por la Ley de Protección al Inquilino o una ordenanza local. Un aviso defectuoso puede hundir el caso.",
-        ),
-      },
-    ],
-  },
-  {
     id: "injury",
     title: L("Injury", "人身伤害", "Lesiones"),
     items: [
@@ -233,31 +177,6 @@ export const faqGroups: FaqGroup[] = [
         answer: L(
           "Get medical care first. Then exchange driver, insurance, and vehicle information, take photos, get witnesses’ contact details, report the accident to your insurer, and keep medical records and bills. Be careful what you say to the other driver’s insurance company before you get advice.",
           "先就医。然后交换驾驶人、保险与车辆信息，拍照，留下证人联系方式，向自己的保险公司报案，并保存病历与账单。在获得意见前，与对方保险公司交谈须谨慎。", "Primero busque atención médica. Luego intercambie datos del conductor, del seguro y del vehículo, tome fotos, obtenga contactos de testigos, reporte el accidente a su aseguradora y conserve historiales y facturas médicas. Tenga cuidado con lo que dice a la aseguradora del otro conductor antes de recibir asesoría.",
-        ),
-      },
-    ],
-  },
-  {
-    id: "business-ip",
-    title: L("Business and intellectual property", "商业与知识产权", "Negocios y propiedad intelectual"),
-    items: [
-      {
-        id: "trademark",
-        question: L("Should I register my trademark?", "我应该注册商标吗？", "¿Debo registrar mi marca?"),
-        answer: L(
-          "If your brand matters to your business, usually yes. A federal registration gives nationwide rights, a public record of ownership, and the right to use the ® symbol. The USPTO’s base filing fee is $350 per class of goods or services (2025 fee schedule). Search for conflicting marks before you file.",
-          "如果品牌对企业重要，通常应当注册。联邦注册赋予全国范围的权利、公开的所有权记录，以及使用 ® 符号的权利。USPTO 基本申请费为每类商品或服务 350 美元（2025 年收费表）。递交前请检索是否存在冲突商标。", "Si su marca importa para su negocio, por lo general sí. Un registro federal da derechos en todo el país, un registro público de titularidad y el derecho a usar el símbolo ®. La tarifa base de presentación de la USPTO es de 350 dólares por clase de bienes o servicios (tabla de 2025). Busque marcas en conflicto antes de presentar.",
-        ),
-      },
-      {
-        id: "contract-sol",
-        question: L(
-          "How long do I have to sue over a broken contract?",
-          "合同违约的起诉期限是多久？", "¿Cuánto tiempo tengo para demandar por un contrato incumplido?",
-        ),
-        answer: L(
-          "In California, generally four years from the breach for a written contract and two years for an oral contract. A contract can sometimes shorten these periods, and other claims have their own deadlines.",
-          "在加州，书面合同一般自违约起四年，口头合同一般为两年。合同有时可以缩短这些期限，其他请求也有各自的期限。", "En California, por lo general cuatro años desde el incumplimiento de un contrato escrito y dos años para un contrato oral. Un contrato a veces puede acortar estos plazos, y otros reclamos tienen sus propios términos.",
         ),
       },
     ],

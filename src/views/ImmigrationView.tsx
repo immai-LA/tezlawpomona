@@ -41,14 +41,6 @@ const areas = [
       es: ["Acciones de mandamus y de la APA por casos retrasados", "Peticiones de hábeas corpus", "Peticiones de revisión en los Circuitos Quinto y Noveno"],
     },
   },
-  {
-    title: { en: "Business and investor", zh: "商业与投资移民", es: "Negocios e inversionistas" },
-    items: {
-      en: ["EB-5 petitions and RFE responses", "H-1B, L-1, EB-1/2/3", "E-1, E-2, and B-1"],
-      zh: ["EB-5 申请及补件回复", "H-1B、L-1、EB-1/2/3", "E-1、E-2 及 B-1"],
-      es: ["Peticiones EB-5 y respuestas a solicitudes de evidencia", "H-1B, L-1, EB-1/2/3", "E-1, E-2 y B-1"],
-    },
-  },
 ];
 
 const steps = [

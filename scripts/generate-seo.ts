@@ -2,16 +2,18 @@ import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import {
   enabledNews,
-  enabledPracticeAreas,
   localePath,
   phoneLabel,
   siteConfig,
 } from "../src/config/siteConfig";
+import { practiceCategories, practiceDetailPath, practiceItems } from "../src/data/practiceAreas";
 
 const routes = [
   "/",
   "/immigration/",
   "/practice-areas/",
+  ...practiceItems.map((item) => practiceDetailPath(item.slug)),
+  "/attorney/",
   "/about/",
   "/faq/",
   "/online-services/",
@@ -47,8 +49,14 @@ ${routes
 </urlset>
 `;
 
-const practices = enabledPracticeAreas()
-  .map((area) => `- ${area.title.en} / ${area.title.zh} / ${area.title.es}`)
+const practices = practiceCategories
+  .map((category) => {
+    const lines = practiceItems
+      .filter((item) => item.categoryId === category.id)
+      .map((item) => `  - ${item.title.en} / ${item.title.zh} / ${item.title.es} (${practiceDetailPath(item.slug)})`)
+      .join("\n");
+    return `- ${category.title.en} / ${category.title.zh} / ${category.title.es}\n${lines}`;
+  })
   .join("\n");
 
 const news = enabledNews()
@@ -83,12 +91,11 @@ Managing Attorney: ${siteConfig.attorney.name} (${siteConfig.attorney.honorificZ
 
 Languages: attorneys work in English and Mandarin (普通话). Spanish help comes from office staff, not an attorney. Vietnamese help comes from office staff, not an attorney, and is by appointment.
 
-Consultation fee: ${siteConfig.consultationFee.display.en} ${siteConfig.consultationFee.format.en}
+Consultations are by appointment.
 
 Zara is an automated digital assistant, not a lawyer, and does not give legal advice.
 
-## Practice areas enabled for this site
-These groups currently mirror the main firm. Pomona office case acceptance list: To be added / confirmed. Pomona 办公室实际受理清单：待添加/确认. Lista confirmada de casos de la oficina de Pomona: Por agregar / confirmar.
+## Practice areas confirmed for the Pomona office
 ${practices}
 
 ## Social accounts
@@ -106,6 +113,7 @@ ${sisters}
 - Spanish: ${loc(localePath("es", "/"))}
 - Immigration: ${loc(localePath("en", "/immigration/"))}, ${loc(localePath("zh", "/immigration/"))}, and ${loc(localePath("es", "/immigration/"))}
 - Practice areas: ${loc(localePath("en", "/practice-areas/"))}, ${loc(localePath("zh", "/practice-areas/"))}, and ${loc(localePath("es", "/practice-areas/"))}
+- Attorney: ${loc(localePath("en", "/attorney/"))}, ${loc(localePath("zh", "/attorney/"))}, and ${loc(localePath("es", "/attorney/"))}
 - About: ${loc(localePath("en", "/about/"))}, ${loc(localePath("zh", "/about/"))}, and ${loc(localePath("es", "/about/"))}
 - FAQ: ${loc(localePath("en", "/faq/"))}, ${loc(localePath("zh", "/faq/"))}, and ${loc(localePath("es", "/faq/"))}
 - Online services: ${loc(localePath("en", "/online-services/"))}, ${loc(localePath("zh", "/online-services/"))}, and ${loc(localePath("es", "/online-services/"))}

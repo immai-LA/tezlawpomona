@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   path: "/practice-areas/",
   title: "Practice Areas",
   description:
-    "Practice groups offered through TEZ Law Firm, with Pomona Office intake badges that can be updated in the site configuration.",
+    "Practice areas the TEZ Law Firm Pomona Office can take, grouped so visitors can open the detail page closest to their situation.",
 });
 
 export default function Page() {

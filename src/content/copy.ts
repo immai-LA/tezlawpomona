@@ -4,21 +4,23 @@ const L = (en: string, zh: string, es: string): Localized => ({ en, zh, es });
 
 export const ui = {
   nav: {
+    home: L("Home", "首页", "Inicio"),
     practice: L("Practice Areas", "业务范围", "Práctica"),
+    attorney: L("Attorney", "律师", "Abogado"),
     immigration: L("Immigration", "移民", "Inmigración"),
-    online: L("Online Services", "在线服务", "En línea"),
+    online: L("Services", "服务", "Servicios"),
     news: L("News", "新闻", "Noticias"),
     about: L("About", "关于", "Nosotros"),
     faq: L("FAQ", "常见问题", "Preguntas"),
     contact: L("Contact", "联系", "Contacto"),
-    book: L("Book Consultation", "预约咨询", "Consulta"),
+    book: L("Request consultation", "预约咨询", "Solicitar consulta"),
     menu: L("Menu", "菜单", "Menú"),
     close: L("Close", "关闭", "Cerrar"),
   },
   cta: {
     contactPomona: L("Contact Pomona Office", "联系 Pomona 办公室", "Contactar la oficina de Pomona"),
     explore: L("Explore Practice Areas", "查看业务范围", "Ver áreas de práctica"),
-    book: L("Book Consultation", "预约咨询", "Agendar consulta"),
+    book: L("Request consultation", "预约咨询", "Solicitar consulta"),
   },
   footer: {
     advertising: L("Attorney Advertising", "律师广告", "Publicidad de abogados"),
